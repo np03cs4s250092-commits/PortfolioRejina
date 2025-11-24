@@ -1,32 +1,70 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-<title>Portfolio</title>
-<meta charset="utf-8">
-<link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<header>
-	<h1>PORTFOLIO</h1>
-	<nav>
-		
-			<a class="rej" href ="#">Home</a>
-			<a class="rej"href="#">About</a>
-			<a class="rej"href="#">Contact</a>
-
-		</nav>
-<h2>Hello, I am Rejina Rana Magar</h2><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsoYQWd_stlAL4wHra1cL-ntnLfTvD62lUAQ&s">
-</header>
-<section id="section">
-<aside style="background-color:lightblue; float: left; width: 500px; height: 100px;">
-
-	
-<section id="section2">
-	<p>I am Rejia Rana Magar. A girl with really good sense of humour. Recently I have developed my interest in Front end development and have been enjoying doing it but my ultimate interest is in cooking from my childhood.</p>
-	
-</section>
-
 
 <body>
 
+    <!-- Header with Navigation -->
+    <header>
+        <img src="images/profile.jpeg" alt="Profile Image" class="profile-img">
+        <h1>PORTFOLIO</h1>
+
+
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">More</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+    	<div class="container">
+    <div class="box"><h3>Personal Details</h3>
+    	<p>I am Rejina Rana magar,A 20 years old girl born in August 5 2005 in Tikathali,Lalitpur of Nepal.I have a family of four which includes my mother,father and my younger sister.I have always been fond of cooking since chilhood.I started cooking when I was just 12 years old.Furthermore,I love to travel and hangout with my friends and family and love watching beauty contents and doing makeup.</p>
+    </div>
+    <div class="box"><h3>Academics</h3>
+    	<p>
+    		I have completed my high school from D.A.V college taking science(Computer Science) as my major subject.After that I tried for foreign studying but sadly I didn't make it.So, After that,I thought of studying here in Nepal.I took the admission in Herald College Kathmandu with my major subject Bachelor's in Computer Science(BCS).Currently,I am in second year basically third semester.Overall, I have learned basics of Python,HTML,CSS,PHP and Java.
+    	</p>
+    </div>
+    <div class="box"><h3>Future Career</h3>
+    	<p>
+    		As a student studying Computer Science,I do see my future in this field.I have interest in Data Science and front end development.I believe I will be working among these field.Since,I don't have any knowldege about Data Science yet so,I can't say much about it.But I do want to become a data Scientist in the future.I am searching for internships nowadays but it's really a hectic task to find one.Hopefully,I find it and gain my experience so that it will be easier for me to bind in this environment once I start working.
+    </div>
+</div>
+
+        <section class="contact-section">
+            <h1>Contact Me</h1>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="message">Message:</label>
+                <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2025 My Website | Designed by Rejina
+    </footer>
+
 </body>
+</html>
